@@ -1,36 +1,59 @@
-# 📚 Book Library App
+# E-Library — Digital Book Catalog & Favorites App
 
-یک اپلیکیشن وب مدرن برای نمایش، جستجو و مدیریت کتاب‌ها. کاربران می‌توانند کتاب‌ها را جستجو کنند، دسته‌بندی‌ها را مرور کنند، کتاب‌های مشابه ببینند، و علاقه‌مندی‌های خود را مدیریت کنند.  
+A responsive **React 18 + TypeScript** digital library application for browsing, searching, filtering, and bookmarking books, backed by **Zustand** state management and persistent `localStorage` favorites.
 
----
+## Features
 
-## ✨ ویژگی‌ها
+- **Real-time search** (`SearchBar`) across the book catalog
+- **Category filtering** (`bookFilter`) to browse books by topic
+- **Book detail views** (`bookDetails`) displaying description, author, rating, and similar books
+- **Persistent favorites** managed via Zustand (`favoriteStore.ts`) and `localStorage`
+- **Shareable book links** via client-side routing (`React Router v6`)
+- **Responsive layout** built with Tailwind CSS and MUI/React Icons
 
-- جستجوی سریع کتاب‌ها با تایپ زنده
-- دسته‌بندی کتاب‌ها بر اساس موضوع
-- مشاهده جزئیات هر کتاب شامل توضیحات، نویسنده و رتبه‌بندی
-- مدیریت علاقه‌مندی‌ها با ذخیره در **LocalStorage**
-- مشاهده کتاب‌های مشابه در همان دسته‌بندی
-- قابلیت اشتراک‌گذاری لینک کتاب
-- طراحی مدرن و ریسپانسیو با Tailwind CSS
-- تجربه کاربری روان و انیمیشن‌های جذاب
+## Tech Stack
 
----
+- **Core:** React 18, TypeScript 5
+- **Routing:** React Router v6
+- **State:** Zustand (`bookStore`, `favoriteStore`)
+- **Styling & Icons:** Tailwind CSS 3, MUI Icons, React Icons
 
-## 🛠️ تکنولوژی‌ها
+## Project Structure
 
-- **React** + TypeScript
-- **Zustand** برای مدیریت استیت
-- **React Router** برای روتینگ
-- **Tailwind CSS** برای طراحی واکنش‌گرا
-- **MUI Icons** برای آیکون‌ها
+```text
+src/
+├── components/
+│   ├── bookCard.tsx
+│   ├── bookFilter.tsx
+│   ├── header.tsx
+│   └── SearchBar.tsx
+├── data/
+│   ├── books.tsx
+│   └── routes.tsx
+├── pages/
+│   ├── About.tsx
+│   ├── bookDetails.tsx
+│   ├── Contact.tsx
+│   ├── Favorites.tsx
+│   └── home.tsx
+└── store/
+    ├── bookStore.ts
+    └── favoriteStore.ts
+```
 
----
-
-## 🚀 نصب و اجرا
+## Getting Started
 
 ```bash
 git clone https://github.com/farzinkamrany/e-library.git
-cd book-library-app
+cd e-library
 npm install
 npm start
+```
+
+## Scripts
+
+| Command | Description |
+| :--- | :--- |
+| `npm start` | Start development server |
+| `npm run build` | Build production bundle |
+| `npm test` | Run test runner |
